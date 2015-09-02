@@ -13,10 +13,12 @@ Trying to run gsDevKitHome on Debian Wheezy will fail quite early in the install
  dpkg --add-architecture i386
  apt-get update
  apt-get upgrade
+ apt-get install curl git gdb
  # it's a good idea restarting the system at this point
  apt-get install libssl1.0.0:i386
  echo -e '\n# experimental\ndeb http://ftp.debian.org/debian experimental main' > /etc/apt/sources.list
  apt-get update
  apt-get -t experimental install libc6-i686:i386 libc6-dev:i386 libc6-dbg:i386
+ apt-get install libpam0g:i386 libstdc++6:i386
 
 The system should be ready for a successful installation at this point.
