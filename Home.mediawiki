@@ -21,4 +21,5 @@ Trying to run gsDevKitHome on Debian Wheezy will fail quite early in the install
  apt-get -t experimental install libc6-i686:i386 libc6-dev:i386 libc6-dbg:i386
  apt-get install libpam0g:i386 libstdc++6:i386
 
-The system should be ready for a successful installation at this point.
+The system should be ready for a successful installation at this point. Before running installServer, however, it is a good idea running the following:
+  export LC_ALL=C
