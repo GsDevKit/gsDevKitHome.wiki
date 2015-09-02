@@ -1,0 +1,11 @@
+Welcome to the gsDevKitHome wiki!
+
+Getting gsDevKitHome to work on a OSX is a piece of cake, it just runs without any hiccups. Getting it to run on Linux is trickier, so here's a guide to have gsDevKitHome working on Debian Wheezy.
+
+== Debian 7.6 (Wheezy) ==
+
+Why Debian Wheezy? It happens to be the version I have installed in the cloud, and I'm not ready to upgrade it as it will probably break lots of services I have running there.
+
+Trying to run gsDevKitHome on Debian Wheezy will fail quite early in the installation process. The following are prerequisites for a smooth installation:
+
+# Install 
