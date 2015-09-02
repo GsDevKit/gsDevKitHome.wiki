@@ -19,7 +19,7 @@ Trying to run gsDevKitHome on Debian Wheezy will fail quite early in the install
  echo -e '\n# experimental\ndeb http://ftp.debian.org/debian experimental main' > /etc/apt/sources.list
  apt-get update
  apt-get -t experimental install libc6-i686:i386 libc6-dev:i386 libc6-dbg:i386
- apt-get install libpam0g:i386 libstdc++6:i386
+ apt-get install libpam0g:i386 libstdc++6:i386 ia32-libs
 
 The system should be ready for a successful installation at this point. Before running installServer, however, it is a good idea running the following:
   export LC_ALL=C
