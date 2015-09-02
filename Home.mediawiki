@@ -8,4 +8,15 @@ Why Debian Wheezy? It happens to be the version I have installed in the cloud, a
 
 Trying to run gsDevKitHome on Debian Wheezy will fail quite early in the installation process. The following are prerequisites for a smooth installation:
 
-# Install 
+# Download and install Debian 7.6 Wheezy amd64 with Gnome, all defaults
+# Login, open a Root Terminal, and run the following
+ dpkg --add-architecture i386
+ apt-get update
+ apt-get upgrade
+ # it's a good idea restarting the system at this point
+ apt-get install libssl1.0.0:i386
+ echo -e '\n# experimental\ndeb http://ftp.debian.org/debian experimental main' > /etc/apt/sources.list
+ apt-get update
+ apt-get -t experimental install libc6-i686:i386 libc6-dev:i386 libc6-dbg:i386
+
+The system should be ready for a successful installation at this point.
